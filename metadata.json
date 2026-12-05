@@ -1,0 +1,6 @@
+{
+  "name": "Noor Al Khair",
+  "description": "UAE courier and parcel delivery platform for customers, drivers, and dispatchers with English and Arabic support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
